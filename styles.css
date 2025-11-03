@@ -1,0 +1,32 @@
+table,
+th,
+td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    margin: 10px;
+}
+
+.autopicker {
+    margin-left: 70%;
+    margin-right: 10%;
+    width: 25%;
+}
+
+.selector {
+    margin-left: 15%;
+    margin-right: 15%;
+    margin-top: 5%;
+    width: 50%;
+}
+
+.table-selector {
+    margin-left: 5%;
+    margin-right: 5%;
+    width: 90%;
+}
+
+.action-button {
+    margin-left: 6.5%;
+    margin-top: 3%;
+    width: 40%;
+}
